@@ -1,0 +1,42 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>com.piyush</groupId>
+  <artifactId>hello-world-library</artifactId>
+  <version>1.0.0</version>
+  <packaging>jar</packaging>
+
+  <name>Hello World Library</name>
+  <description>Demo Maven Library</description>
+  <url>https://github.com/piysati/hello-world-library</url>
+
+  <licenses>
+    <license>
+      <name>MIT</name>
+      <url>https://opensource.org/licenses/MIT</url>
+    </license>
+  </licenses>
+
+  <developers>
+    <developer>
+      <name>Piyush Sati</name>
+      <email>your-email@example.com</email>
+    </developer>
+  </developers>
+
+  <scm>
+    <connection>scm:git:https://github.com/piysati/hello-world-library.git</connection>
+    <developerConnection>scm:git:ssh://github.com/piysati/hello-world-library.git</developerConnection>
+    <url>https://github.com/piysati/hello-world-library</url>
+  </scm>
+
+
+  <properties>
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  </properties>
+
+</project>
